@@ -26,6 +26,9 @@
 </tr>
 </table>
 
+<p align="center"><a href="https://www.runninghub.ai/call-api?source=github"><img src="assets/images/sponsors/runninghub-banner.png" alt="RunningHub API" width="100%"></a></p>
+<p align="center"><a href="https://www.runninghub.ai/call-api?source=github"><img src="assets/images/sponsors/runninghub-card.png" alt="RunningHub API 介绍" width="100%"></a></p>
+
 ## 小说蒸馏与法相连续帧
 
 两个 Skill 可以接力使用，也可以单独调用：

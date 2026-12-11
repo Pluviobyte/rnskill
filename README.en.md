@@ -27,6 +27,9 @@ General-purpose coding skills, more coming soon.
 </tr>
 </table>
 
+<p align="center"><a href="https://www.runninghub.ai/call-api?source=github"><img src="assets/images/sponsors/runninghub-banner.png" alt="RunningHub API" width="100%"></a></p>
+<p align="center"><a href="https://www.runninghub.ai/call-api?source=github"><img src="assets/images/sponsors/runninghub-card.png" alt="RunningHub API" width="100%"></a></p>
+
 ## Novel Distillation and Avatar Keyframes
 
 Use the two skills together or independently:
