@@ -25,10 +25,14 @@ General-purpose coding skills, more coming soon.
 <p><strong><a href="https://www.packyapi.com/register?aff=cSVG">Sign up through the link and start building today.</a></strong></p>
 </td>
 </tr>
+<tr>
+<td width="180" align="center"><a href="https://www.runninghub.ai/call-api?source=github"><img src="assets/images/sponsors/runninghub-logo.png" alt="RunningHub" width="150"></a></td>
+<td>
+<p>Access 400+ leading AI models via one API — Seedance, Kling, MiniMax, Nano Banana, Veo, and more — at highly competitive prices. RunningHub covers LLM, multimodal, and workflow APIs, with high-concurrency support, end-to-end encryption, and pay-as-you-go billing. For discounts and free testing, contact zhenyuedong@haima.me.</p>
+<p><strong><a href="https://www.runninghub.ai/call-api?source=github">Test the API for free.</a></strong></p>
+</td>
+</tr>
 </table>
-
-<p align="center"><a href="https://www.runninghub.ai/call-api?source=github"><img src="assets/images/sponsors/runninghub-banner.png" alt="RunningHub API" width="100%"></a></p>
-<p align="center"><a href="https://www.runninghub.ai/call-api?source=github"><img src="assets/images/sponsors/runninghub-card.png" alt="RunningHub API" width="100%"></a></p>
 
 ## Novel Distillation and Avatar Keyframes
 
